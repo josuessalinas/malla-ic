@@ -1,0 +1,18 @@
+# Solo se publica la app. Todo lo demás (apuntes, respaldos, laboratorios, datos personales) queda local.
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/malla_curricular.html
+!/sw.js
+!/manifest.json
+!/icon.svg
+!/icon-192.png
+!/icon-512.png
+!/icon-maskable-512.png
+!/apple-touch-icon.png
+!/data/
+/data/*
+!/data/silabos-2026-2.js
+!/data/silabos-2026-2.json
+!/data/extraer_silabos.py
